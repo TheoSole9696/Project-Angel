@@ -3,7 +3,11 @@ class Program
 {
     static void Main(string[] args)
     {
-        Jogo jogo = new Jogo();
-        jogo.Executar();
+        while (true)
+        {
+            Jogo jogo = new Jogo();
+            jogo.Executar();
+        }
     }
 }
+//Só Deus sabe como esse código tá funcionando
